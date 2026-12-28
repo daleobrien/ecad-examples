@@ -1,0 +1,14 @@
+{
+  "title": "Air Quality Monitor",
+  "summary": "Shows CO2 on a small screen, with lights and a beep when a room needs air.",
+  "group": "Home and Wi-Fi",
+  "tags": [
+    "ESP32",
+    "SCD41",
+    "CO2",
+    "OLED",
+    "Qwiic",
+    "wireless"
+  ],
+  "built": false
+}

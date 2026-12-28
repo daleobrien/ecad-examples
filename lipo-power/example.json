@@ -1,0 +1,14 @@
+{
+  "title": "LiPo Charger and 5 V Supply",
+  "summary": "Charges a LiPo cell from USB-C and makes 5 V from it.",
+  "group": "Power",
+  "tags": [
+    "TP4056",
+    "MT3608",
+    "battery",
+    "USB-C",
+    "boost",
+    "SMD"
+  ],
+  "built": false
+}

@@ -1,0 +1,12 @@
+{
+  "title": "LED Strip Controller",
+  "summary": "Runs two strips of addressable LEDs over Wi-Fi from an ESP32, with a fuse and proper 5 V data.",
+  "group": "Home and Wi-Fi",
+  "tags": [
+    "ESP32",
+    "WLED",
+    "WS2812B",
+    "wireless"
+  ],
+  "built": false
+}

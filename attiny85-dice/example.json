@@ -1,7 +1,0 @@
-{
-  "title": "ATtiny85 Dice",
-  "summary": "Press the button to roll. Shows a bare microcontroller, what it needs beside it, and the header to program it by.",
-  "group": "First boards",
-  "tags": ["microcontroller", "AVR", "Arduino", "button", "LED", "ISP", "through-hole"],
-  "built": false
-}

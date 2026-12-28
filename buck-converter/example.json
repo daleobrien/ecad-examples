@@ -1,0 +1,11 @@
+{
+  "title": "Adjustable Buck Converter",
+  "summary": "Steps 5 to 28 V down to whatever you set, at up to 2 A.",
+  "group": "Power",
+  "tags": [
+    "LM2596",
+    "step-down",
+    "regulator"
+  ],
+  "built": false
+}

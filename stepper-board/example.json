@@ -1,0 +1,15 @@
+{
+  "title": "Three-Axis Stepper Board",
+  "summary": "Drives three stepper motors from an Arduino Nano, for a plotter or small CNC machine.",
+  "group": "Robots and motors",
+  "tags": [
+    "Arduino",
+    "Nano",
+    "A4988",
+    "GRBL",
+    "CNC",
+    "stepper",
+    "motor"
+  ],
+  "built": false
+}

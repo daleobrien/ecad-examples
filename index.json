@@ -2,59 +2,127 @@
   "version": 1,
   "examples": [
     {
-      "id": "555-blinker",
-      "title": "555 Blinker",
-      "summary": "A red LED that blinks once a second. A good first board: every part is on legs, and easy to solder by hand.",
-      "group": "First boards",
+      "id": "led-strip-controller",
+      "title": "LED Strip Controller",
+      "summary": "Runs two strips of addressable LEDs over Wi-Fi from an ESP32, with a fuse and proper 5 V data.",
+      "group": "Home and Wi-Fi",
       "tags": [
-        "timer",
-        "LED",
-        "through-hole",
-        "5 V",
-        "oscillator"
+        "ESP32",
+        "WLED",
+        "WS2812B",
+        "wireless"
       ],
       "built": false,
-      "file": "555-blinker/555-blinker.ecad",
-      "picture": "555-blinker/555-blinker.svg",
+      "file": "led-strip-controller/led-strip-controller.ecad",
+      "picture": "led-strip-controller/led-strip-controller.svg",
       "version": 3,
       "revision": 5
     },
     {
-      "id": "night-light",
-      "title": "Night Light",
-      "summary": "Three white LEDs that come on as the room gets dark. Shows a sensor in a voltage divider, and a MOSFET as a switch.",
-      "group": "First boards",
+      "id": "four-relay-board",
+      "title": "Four-Relay Board",
+      "summary": "Four low-voltage relays switched over Wi-Fi by an ESP32.",
+      "group": "Home and Wi-Fi",
       "tags": [
-        "photoresistor",
-        "LDR",
-        "MOSFET",
-        "LED",
-        "through-hole",
-        "5 V"
+        "ESP32",
+        "relay",
+        "ULN2003",
+        "wireless"
       ],
       "built": false,
-      "file": "night-light/night-light.ecad",
-      "picture": "night-light/night-light.svg",
+      "file": "four-relay-board/four-relay-board.ecad",
+      "picture": "four-relay-board/four-relay-board.svg",
       "version": 3,
       "revision": 5
     },
     {
-      "id": "attiny85-dice",
-      "title": "ATtiny85 Dice",
-      "summary": "Press the button to roll. Shows a bare microcontroller, what it needs beside it, and the header to program it by.",
-      "group": "First boards",
+      "id": "battery-sensor",
+      "title": "Battery Temperature Sensor",
+      "summary": "A small temperature, humidity and pressure sensor that runs from a LiPo cell and sleeps between readings.",
+      "group": "Home and Wi-Fi",
       "tags": [
-        "microcontroller",
-        "AVR",
-        "Arduino",
-        "button",
-        "LED",
-        "ISP",
-        "through-hole"
+        "ESP32",
+        "BME280",
+        "LiPo",
+        "Zigbee",
+        "wireless",
+        "battery"
       ],
       "built": false,
-      "file": "attiny85-dice/attiny85-dice.ecad",
-      "picture": "attiny85-dice/attiny85-dice.svg",
+      "file": "battery-sensor/battery-sensor.ecad",
+      "picture": "battery-sensor/battery-sensor.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "plant-waterer",
+      "title": "Plant Waterer",
+      "summary": "Reads the soil in two pots and runs a small pump for each, over Wi-Fi.",
+      "group": "Home and Wi-Fi",
+      "tags": [
+        "ESP32",
+        "pump",
+        "soil",
+        "moisture",
+        "wireless"
+      ],
+      "built": false,
+      "file": "plant-waterer/plant-waterer.ecad",
+      "picture": "plant-waterer/plant-waterer.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "air-quality-monitor",
+      "title": "Air Quality Monitor",
+      "summary": "Shows CO2 on a small screen, with lights and a beep when a room needs air.",
+      "group": "Home and Wi-Fi",
+      "tags": [
+        "ESP32",
+        "SCD41",
+        "CO2",
+        "OLED",
+        "Qwiic",
+        "wireless"
+      ],
+      "built": false,
+      "file": "air-quality-monitor/air-quality-monitor.ecad",
+      "picture": "air-quality-monitor/air-quality-monitor.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "garage-door-controller",
+      "title": "Garage Door Controller",
+      "summary": "Presses a garage door opener's button over Wi-Fi, and says if the door is open.",
+      "group": "Home and Wi-Fi",
+      "tags": [
+        "ESP32",
+        "relay",
+        "reed",
+        "switch",
+        "wireless"
+      ],
+      "built": false,
+      "file": "garage-door-controller/garage-door-controller.ecad",
+      "picture": "garage-door-controller/garage-door-controller.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "esp32-cam-base",
+      "title": "ESP32-CAM Base",
+      "summary": "Gives an ESP32-CAM USB-C power, a way to load programs, a light and a motion sensor.",
+      "group": "Home and Wi-Fi",
+      "tags": [
+        "ESP32",
+        "camera",
+        "PIR",
+        "wireless"
+      ],
+      "built": false,
+      "file": "esp32-cam-base/esp32-cam-base.ecad",
+      "picture": "esp32-cam-base/esp32-cam-base.svg",
       "version": 3,
       "revision": 5
     },
@@ -62,7 +130,7 @@
       "id": "xiao-weather",
       "title": "XIAO Weather",
       "summary": "Temperature, humidity and pressure over Wi-Fi, from a XIAO ESP32-C3 and a BME280. Shows modules, I²C and USB-C power.",
-      "group": "Sensors",
+      "group": "Home and Wi-Fi",
       "tags": [
         "ESP32",
         "BME280",
@@ -74,6 +142,429 @@
       "built": false,
       "file": "xiao-weather/xiao-weather.ecad",
       "picture": "xiao-weather/xiao-weather.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "macro-pad",
+      "title": "Macro Pad",
+      "summary": "Nine hot-swap keys and a knob on a XIAO RP2040.",
+      "group": "Keyboards and controls",
+      "tags": [
+        "RP2040",
+        "keyboard",
+        "KMK",
+        "QMK",
+        "MX",
+        "hot-swap",
+        "encoder"
+      ],
+      "built": false,
+      "file": "macro-pad/macro-pad.ecad",
+      "picture": "macro-pad/macro-pad.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "number-pad",
+      "title": "Number Pad",
+      "summary": "A 17-key USB number pad with hot-swap switches, on a Raspberry Pi Pico.",
+      "group": "Keyboards and controls",
+      "tags": [
+        "RP2040",
+        "Pico",
+        "keyboard",
+        "QMK",
+        "KMK",
+        "MX",
+        "hot-swap"
+      ],
+      "built": false,
+      "file": "number-pad/number-pad.ecad",
+      "picture": "number-pad/number-pad.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "split-keyboard",
+      "title": "Split Keyboard",
+      "summary": "A 36-key wireless keyboard in one piece, with its halves apart.",
+      "group": "Keyboards and controls",
+      "tags": [
+        "nRF52840",
+        "ZMK",
+        "keyboard",
+        "Bluetooth",
+        "MX",
+        "hot-swap",
+        "battery"
+      ],
+      "built": false,
+      "file": "split-keyboard/split-keyboard.ecad",
+      "picture": "split-keyboard/split-keyboard.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "game-controller",
+      "title": "USB Game Controller",
+      "summary": "Two thumbsticks and ten buttons on a Raspberry Pi Pico.",
+      "group": "Keyboards and controls",
+      "tags": [
+        "RP2040",
+        "Pico",
+        "joystick",
+        "gamepad",
+        "74HC4051"
+      ],
+      "built": false,
+      "file": "game-controller/game-controller.ecad",
+      "picture": "game-controller/game-controller.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "midi-controller",
+      "title": "MIDI Controller",
+      "summary": "Eight knobs and eight pads, over USB or a MIDI lead.",
+      "group": "Keyboards and controls",
+      "tags": [
+        "RP2040",
+        "Pico",
+        "MIDI",
+        "music",
+        "74HC4051",
+        "MX"
+      ],
+      "built": false,
+      "file": "midi-controller/midi-controller.ecad",
+      "picture": "midi-controller/midi-controller.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "esp32-s3-board",
+      "title": "ESP32-S3 Dev Board",
+      "summary": "A bare ESP32-S3 module with USB-C, power and headers: your own dev board.",
+      "group": "Dev boards and tools",
+      "tags": [
+        "ESP32-S3",
+        "USB-C",
+        "wireless",
+        "SMD"
+      ],
+      "built": false,
+      "file": "esp32-s3-board/esp32-s3-board.ecad",
+      "picture": "esp32-s3-board/esp32-s3-board.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "arduino-compatible",
+      "title": "Arduino-Compatible Board",
+      "summary": "An ATmega328P with USB-C and an Uno's headers, from the bare chips.",
+      "group": "Dev boards and tools",
+      "tags": [
+        "ATmega328P",
+        "Arduino",
+        "Uno",
+        "CH340",
+        "USB-C",
+        "SMD"
+      ],
+      "built": false,
+      "file": "arduino-compatible/arduino-compatible.ecad",
+      "picture": "arduino-compatible/arduino-compatible.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "attiny-programmer",
+      "title": "ATtiny Programmer Shield",
+      "summary": "Turns an Arduino Uno into a programmer for ATtiny85 chips.",
+      "group": "Dev boards and tools",
+      "tags": [
+        "ATtiny85",
+        "Arduino",
+        "Uno",
+        "shield",
+        "ISP"
+      ],
+      "built": false,
+      "file": "attiny-programmer/attiny-programmer.ecad",
+      "picture": "attiny-programmer/attiny-programmer.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "usb-serial-adapter",
+      "title": "USB to Serial Adapter",
+      "summary": "USB-C to a serial port, for loading programs and reading messages, at 3.3 V.",
+      "group": "Dev boards and tools",
+      "tags": [
+        "CH340",
+        "UART",
+        "FTDI",
+        "USB-C",
+        "SMD"
+      ],
+      "built": false,
+      "file": "usb-serial-adapter/usb-serial-adapter.ecad",
+      "picture": "usb-serial-adapter/usb-serial-adapter.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "level-shifter",
+      "title": "Level Shifter",
+      "summary": "Lets a 3.3 V board talk to a 5 V one, four lines at a time.",
+      "group": "Dev boards and tools",
+      "tags": [
+        "I2C",
+        "BSS138",
+        "3.3V",
+        "5V",
+        "SMD"
+      ],
+      "built": false,
+      "file": "level-shifter/level-shifter.ecad",
+      "picture": "level-shifter/level-shifter.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "raspberry-pi-hat",
+      "title": "Raspberry Pi Add-on",
+      "summary": "A fan, a temperature sensor, a button and a light for a Raspberry Pi.",
+      "group": "Dev boards and tools",
+      "tags": [
+        "Raspberry",
+        "Pi",
+        "fan",
+        "DS18B20",
+        "Qwiic",
+        "PWM"
+      ],
+      "built": false,
+      "file": "raspberry-pi-hat/raspberry-pi-hat.ecad",
+      "picture": "raspberry-pi-hat/raspberry-pi-hat.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "two-wheel-robot",
+      "title": "Two-Wheel Robot",
+      "summary": "A robot's main board: a Pico, two motors, three line sensors and a distance sensor.",
+      "group": "Robots and motors",
+      "tags": [
+        "RP2040",
+        "Pico",
+        "DRV8833",
+        "TCRT5000",
+        "motor",
+        "battery"
+      ],
+      "built": false,
+      "file": "two-wheel-robot/two-wheel-robot.ecad",
+      "picture": "two-wheel-robot/two-wheel-robot.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "stepper-board",
+      "title": "Three-Axis Stepper Board",
+      "summary": "Drives three stepper motors from an Arduino Nano, for a plotter or small CNC machine.",
+      "group": "Robots and motors",
+      "tags": [
+        "Arduino",
+        "Nano",
+        "A4988",
+        "GRBL",
+        "CNC",
+        "stepper",
+        "motor"
+      ],
+      "built": false,
+      "file": "stepper-board/stepper-board.ecad",
+      "picture": "stepper-board/stepper-board.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "servo-controller",
+      "title": "16-Servo Controller",
+      "summary": "Runs 16 servos over I²C, from any board.",
+      "group": "Robots and motors",
+      "tags": [
+        "PCA9685",
+        "servo",
+        "PWM",
+        "I2C",
+        "Qwiic"
+      ],
+      "built": false,
+      "file": "servo-controller/servo-controller.ecad",
+      "picture": "servo-controller/servo-controller.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "fan-controller",
+      "title": "PWM Fan Controller",
+      "summary": "Runs four PC fans by temperature, and reads their speed.",
+      "group": "Robots and motors",
+      "tags": [
+        "RP2040",
+        "fan",
+        "DS18B20",
+        "12V",
+        "Noctua"
+      ],
+      "built": false,
+      "file": "fan-controller/fan-controller.ecad",
+      "picture": "fan-controller/fan-controller.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "lipo-power",
+      "title": "LiPo Charger and 5 V Supply",
+      "summary": "Charges a LiPo cell from USB-C and makes 5 V from it.",
+      "group": "Power",
+      "tags": [
+        "TP4056",
+        "MT3608",
+        "battery",
+        "USB-C",
+        "boost",
+        "SMD"
+      ],
+      "built": false,
+      "file": "lipo-power/lipo-power.ecad",
+      "picture": "lipo-power/lipo-power.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "usb-c-pd-trigger",
+      "title": "USB-C Power Trigger",
+      "summary": "Asks a USB-C charger for 9, 12, 15 or 20 V.",
+      "group": "Power",
+      "tags": [
+        "CH224K",
+        "Power",
+        "Delivery",
+        "PD",
+        "USB-C",
+        "SMD"
+      ],
+      "built": false,
+      "file": "usb-c-pd-trigger/usb-c-pd-trigger.ecad",
+      "picture": "usb-c-pd-trigger/usb-c-pd-trigger.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "buck-converter",
+      "title": "Adjustable Buck Converter",
+      "summary": "Steps 5 to 28 V down to whatever you set, at up to 2 A.",
+      "group": "Power",
+      "tags": [
+        "LM2596",
+        "step-down",
+        "regulator"
+      ],
+      "built": false,
+      "file": "buck-converter/buck-converter.ecad",
+      "picture": "buck-converter/buck-converter.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "breadboard-supply",
+      "title": "Breadboard Power Supply",
+      "summary": "USB-C to a breadboard's rails, at 5 V or 3.3 V.",
+      "group": "Power",
+      "tags": [
+        "breadboard",
+        "USB-C",
+        "3.3V",
+        "5V"
+      ],
+      "built": false,
+      "file": "breadboard-supply/breadboard-supply.ecad",
+      "picture": "breadboard-supply/breadboard-supply.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "guitar-overdrive",
+      "title": "Guitar Overdrive",
+      "summary": "A pedal that turns a clean guitar into a warm, crunchy one.",
+      "group": "Sound and displays",
+      "tags": [
+        "TL072",
+        "pedal",
+        "guitar",
+        "effects",
+        "audio"
+      ],
+      "built": false,
+      "file": "guitar-overdrive/guitar-overdrive.ecad",
+      "picture": "guitar-overdrive/guitar-overdrive.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "headphone-amp",
+      "title": "Headphone Amplifier",
+      "summary": "A small stereo amplifier for headphones, on parts with legs.",
+      "group": "Sound and displays",
+      "tags": [
+        "NE5532",
+        "audio",
+        "stereo",
+        "headphones"
+      ],
+      "built": false,
+      "file": "headphone-amp/headphone-amp.ecad",
+      "picture": "headphone-amp/headphone-amp.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "wifi-speaker",
+      "title": "Wi-Fi Speaker",
+      "summary": "Plays internet radio or announcements through a small speaker.",
+      "group": "Sound and displays",
+      "tags": [
+        "ESP32",
+        "MAX98357",
+        "I2S",
+        "audio",
+        "wireless"
+      ],
+      "built": false,
+      "file": "wifi-speaker/wifi-speaker.ecad",
+      "picture": "wifi-speaker/wifi-speaker.svg",
+      "version": 3,
+      "revision": 5
+    },
+    {
+      "id": "led-matrix-clock",
+      "title": "LED Matrix Clock",
+      "summary": "A clock for a row of LED matrix modules, set over Wi-Fi and kept by a coin cell.",
+      "group": "Sound and displays",
+      "tags": [
+        "ESP32",
+        "MAX7219",
+        "DS3231",
+        "RTC",
+        "wireless"
+      ],
+      "built": false,
+      "file": "led-matrix-clock/led-matrix-clock.ecad",
+      "picture": "led-matrix-clock/led-matrix-clock.svg",
       "version": 3,
       "revision": 5
     }

@@ -1,0 +1,15 @@
+{
+  "title": "Number Pad",
+  "summary": "A 17-key USB number pad with hot-swap switches, on a Raspberry Pi Pico.",
+  "group": "Keyboards and controls",
+  "tags": [
+    "RP2040",
+    "Pico",
+    "keyboard",
+    "QMK",
+    "KMK",
+    "MX",
+    "hot-swap"
+  ],
+  "built": false
+}

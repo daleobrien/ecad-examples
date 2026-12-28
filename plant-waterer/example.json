@@ -1,0 +1,13 @@
+{
+  "title": "Plant Waterer",
+  "summary": "Reads the soil in two pots and runs a small pump for each, over Wi-Fi.",
+  "group": "Home and Wi-Fi",
+  "tags": [
+    "ESP32",
+    "pump",
+    "soil",
+    "moisture",
+    "wireless"
+  ],
+  "built": false
+}

@@ -1,0 +1,13 @@
+{
+  "title": "16-Servo Controller",
+  "summary": "Runs 16 servos over I²C, from any board.",
+  "group": "Robots and motors",
+  "tags": [
+    "PCA9685",
+    "servo",
+    "PWM",
+    "I2C",
+    "Qwiic"
+  ],
+  "built": false
+}

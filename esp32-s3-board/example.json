@@ -1,0 +1,12 @@
+{
+  "title": "ESP32-S3 Dev Board",
+  "summary": "A bare ESP32-S3 module with USB-C, power and headers: your own dev board.",
+  "group": "Dev boards and tools",
+  "tags": [
+    "ESP32-S3",
+    "USB-C",
+    "wireless",
+    "SMD"
+  ],
+  "built": false
+}

@@ -1,0 +1,13 @@
+{
+  "title": "USB to Serial Adapter",
+  "summary": "USB-C to a serial port, for loading programs and reading messages, at 3.3 V.",
+  "group": "Dev boards and tools",
+  "tags": [
+    "CH340",
+    "UART",
+    "FTDI",
+    "USB-C",
+    "SMD"
+  ],
+  "built": false
+}

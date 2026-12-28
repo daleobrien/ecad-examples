@@ -1,0 +1,12 @@
+{
+  "title": "ESP32-CAM Base",
+  "summary": "Gives an ESP32-CAM USB-C power, a way to load programs, a light and a motion sensor.",
+  "group": "Home and Wi-Fi",
+  "tags": [
+    "ESP32",
+    "camera",
+    "PIR",
+    "wireless"
+  ],
+  "built": false
+}

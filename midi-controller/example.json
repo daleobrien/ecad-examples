@@ -1,0 +1,14 @@
+{
+  "title": "MIDI Controller",
+  "summary": "Eight knobs and eight pads, over USB or a MIDI lead.",
+  "group": "Keyboards and controls",
+  "tags": [
+    "RP2040",
+    "Pico",
+    "MIDI",
+    "music",
+    "74HC4051",
+    "MX"
+  ],
+  "built": false
+}

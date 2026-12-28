@@ -1,0 +1,12 @@
+{
+  "title": "Four-Relay Board",
+  "summary": "Four low-voltage relays switched over Wi-Fi by an ESP32.",
+  "group": "Home and Wi-Fi",
+  "tags": [
+    "ESP32",
+    "relay",
+    "ULN2003",
+    "wireless"
+  ],
+  "built": false
+}

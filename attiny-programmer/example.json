@@ -1,0 +1,13 @@
+{
+  "title": "ATtiny Programmer Shield",
+  "summary": "Turns an Arduino Uno into a programmer for ATtiny85 chips.",
+  "group": "Dev boards and tools",
+  "tags": [
+    "ATtiny85",
+    "Arduino",
+    "Uno",
+    "shield",
+    "ISP"
+  ],
+  "built": false
+}

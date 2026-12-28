@@ -1,0 +1,14 @@
+{
+  "title": "Arduino-Compatible Board",
+  "summary": "An ATmega328P with USB-C and an Uno's headers, from the bare chips.",
+  "group": "Dev boards and tools",
+  "tags": [
+    "ATmega328P",
+    "Arduino",
+    "Uno",
+    "CH340",
+    "USB-C",
+    "SMD"
+  ],
+  "built": false
+}

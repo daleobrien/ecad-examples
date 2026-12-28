@@ -1,0 +1,15 @@
+{
+  "title": "Macro Pad",
+  "summary": "Nine hot-swap keys and a knob on a XIAO RP2040.",
+  "group": "Keyboards and controls",
+  "tags": [
+    "RP2040",
+    "keyboard",
+    "KMK",
+    "QMK",
+    "MX",
+    "hot-swap",
+    "encoder"
+  ],
+  "built": false
+}

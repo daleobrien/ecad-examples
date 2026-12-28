@@ -1,0 +1,13 @@
+{
+  "title": "Level Shifter",
+  "summary": "Lets a 3.3 V board talk to a 5 V one, four lines at a time.",
+  "group": "Dev boards and tools",
+  "tags": [
+    "I2C",
+    "BSS138",
+    "3.3V",
+    "5V",
+    "SMD"
+  ],
+  "built": false
+}

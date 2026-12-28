@@ -1,0 +1,15 @@
+{
+  "title": "Split Keyboard",
+  "summary": "A 36-key wireless keyboard in one piece, with its halves apart.",
+  "group": "Keyboards and controls",
+  "tags": [
+    "nRF52840",
+    "ZMK",
+    "keyboard",
+    "Bluetooth",
+    "MX",
+    "hot-swap",
+    "battery"
+  ],
+  "built": false
+}

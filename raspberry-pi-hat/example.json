@@ -1,0 +1,14 @@
+{
+  "title": "Raspberry Pi Add-on",
+  "summary": "A fan, a temperature sensor, a button and a light for a Raspberry Pi.",
+  "group": "Dev boards and tools",
+  "tags": [
+    "Raspberry",
+    "Pi",
+    "fan",
+    "DS18B20",
+    "Qwiic",
+    "PWM"
+  ],
+  "built": false
+}

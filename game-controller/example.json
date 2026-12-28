@@ -1,0 +1,13 @@
+{
+  "title": "USB Game Controller",
+  "summary": "Two thumbsticks and ten buttons on a Raspberry Pi Pico.",
+  "group": "Keyboards and controls",
+  "tags": [
+    "RP2040",
+    "Pico",
+    "joystick",
+    "gamepad",
+    "74HC4051"
+  ],
+  "built": false
+}

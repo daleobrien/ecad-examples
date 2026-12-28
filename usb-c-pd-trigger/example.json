@@ -1,0 +1,14 @@
+{
+  "title": "USB-C Power Trigger",
+  "summary": "Asks a USB-C charger for 9, 12, 15 or 20 V.",
+  "group": "Power",
+  "tags": [
+    "CH224K",
+    "Power",
+    "Delivery",
+    "PD",
+    "USB-C",
+    "SMD"
+  ],
+  "built": false
+}

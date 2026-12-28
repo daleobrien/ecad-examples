@@ -1,0 +1,13 @@
+{
+  "title": "Wi-Fi Speaker",
+  "summary": "Plays internet radio or announcements through a small speaker.",
+  "group": "Sound and displays",
+  "tags": [
+    "ESP32",
+    "MAX98357",
+    "I2S",
+    "audio",
+    "wireless"
+  ],
+  "built": false
+}

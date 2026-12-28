@@ -1,0 +1,13 @@
+{
+  "title": "Guitar Overdrive",
+  "summary": "A pedal that turns a clean guitar into a warm, crunchy one.",
+  "group": "Sound and displays",
+  "tags": [
+    "TL072",
+    "pedal",
+    "guitar",
+    "effects",
+    "audio"
+  ],
+  "built": false
+}

@@ -1,0 +1,13 @@
+{
+  "title": "PWM Fan Controller",
+  "summary": "Runs four PC fans by temperature, and reads their speed.",
+  "group": "Robots and motors",
+  "tags": [
+    "RP2040",
+    "fan",
+    "DS18B20",
+    "12V",
+    "Noctua"
+  ],
+  "built": false
+}

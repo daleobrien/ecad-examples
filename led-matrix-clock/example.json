@@ -1,0 +1,13 @@
+{
+  "title": "LED Matrix Clock",
+  "summary": "A clock for a row of LED matrix modules, set over Wi-Fi and kept by a coin cell.",
+  "group": "Sound and displays",
+  "tags": [
+    "ESP32",
+    "MAX7219",
+    "DS3231",
+    "RTC",
+    "wireless"
+  ],
+  "built": false
+}

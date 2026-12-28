@@ -1,0 +1,12 @@
+{
+  "title": "Breadboard Power Supply",
+  "summary": "USB-C to a breadboard's rails, at 5 V or 3.3 V.",
+  "group": "Power",
+  "tags": [
+    "breadboard",
+    "USB-C",
+    "3.3V",
+    "5V"
+  ],
+  "built": false
+}

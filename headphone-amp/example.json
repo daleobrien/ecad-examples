@@ -1,0 +1,12 @@
+{
+  "title": "Headphone Amplifier",
+  "summary": "A small stereo amplifier for headphones, on parts with legs.",
+  "group": "Sound and displays",
+  "tags": [
+    "NE5532",
+    "audio",
+    "stereo",
+    "headphones"
+  ],
+  "built": false
+}

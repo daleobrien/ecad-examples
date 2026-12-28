@@ -1,0 +1,14 @@
+{
+  "title": "Battery Temperature Sensor",
+  "summary": "A small temperature, humidity and pressure sensor that runs from a LiPo cell and sleeps between readings.",
+  "group": "Home and Wi-Fi",
+  "tags": [
+    "ESP32",
+    "BME280",
+    "LiPo",
+    "Zigbee",
+    "wireless",
+    "battery"
+  ],
+  "built": false
+}

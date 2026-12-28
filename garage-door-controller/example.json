@@ -1,0 +1,13 @@
+{
+  "title": "Garage Door Controller",
+  "summary": "Presses a garage door opener's button over Wi-Fi, and says if the door is open.",
+  "group": "Home and Wi-Fi",
+  "tags": [
+    "ESP32",
+    "relay",
+    "reed",
+    "switch",
+    "wireless"
+  ],
+  "built": false
+}

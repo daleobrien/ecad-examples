@@ -1,0 +1,14 @@
+{
+  "title": "Two-Wheel Robot",
+  "summary": "A robot's main board: a Pico, two motors, three line sensors and a distance sensor.",
+  "group": "Robots and motors",
+  "tags": [
+    "RP2040",
+    "Pico",
+    "DRV8833",
+    "TCRT5000",
+    "motor",
+    "battery"
+  ],
+  "built": false
+}
