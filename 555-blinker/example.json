@@ -1,0 +1,7 @@
+{
+  "title": "555 Blinker",
+  "summary": "A red LED that blinks once a second. A good first board: every part is on legs, and easy to solder by hand.",
+  "group": "First boards",
+  "tags": ["timer", "LED", "through-hole", "5 V", "oscillator"],
+  "built": false
+}

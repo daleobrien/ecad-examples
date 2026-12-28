@@ -1,0 +1,26 @@
+# Every board passes eCad's Check, and the list and pictures are up to date.
+name: Check
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: examples
+      - uses: actions/checkout@v4
+        with:
+          repository: daleobrien/eCad
+          path: eCad
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            eCad/target
+          key: examples-${{ hashFiles('eCad/Cargo.lock') }}
+      - run: cargo run --release -p ecad-examples -- check ../examples
+        working-directory: eCad

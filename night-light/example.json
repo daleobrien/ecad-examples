@@ -1,0 +1,7 @@
+{
+  "title": "Night Light",
+  "summary": "Three white LEDs that come on as the room gets dark. Shows a sensor in a voltage divider, and a MOSFET as a switch.",
+  "group": "First boards",
+  "tags": ["photoresistor", "LDR", "MOSFET", "LED", "through-hole", "5 V"],
+  "built": false
+}
