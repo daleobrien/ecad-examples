@@ -107,7 +107,7 @@
       "file": "garage-door-controller/garage-door-controller.ecad",
       "picture": "garage-door-controller/garage-door-controller.svg",
       "version": 3,
-      "revision": 10
+      "revision": 15
     },
     {
       "id": "people-sensor",
@@ -154,7 +154,7 @@
       "file": "sensor-box/sensor-box.ecad",
       "picture": "sensor-box/sensor-box.svg",
       "version": 3,
-      "revision": 13
+      "revision": 15
     },
     {
       "id": "matter-switch",
@@ -344,7 +344,7 @@
       "file": "arduino-compatible/arduino-compatible.ecad",
       "picture": "arduino-compatible/arduino-compatible.svg",
       "version": 3,
-      "revision": 10
+      "revision": 15
     },
     {
       "id": "attiny-programmer",
@@ -436,7 +436,7 @@
       "file": "two-wheel-robot/two-wheel-robot.ecad",
       "picture": "two-wheel-robot/two-wheel-robot.svg",
       "version": 3,
-      "revision": 10
+      "revision": 15
     },
     {
       "id": "stepper-board",
@@ -530,7 +530,7 @@
       "file": "usb-c-pd-trigger/usb-c-pd-trigger.ecad",
       "picture": "usb-c-pd-trigger/usb-c-pd-trigger.svg",
       "version": 3,
-      "revision": 10
+      "revision": 15
     },
     {
       "id": "buck-converter",
@@ -636,7 +636,7 @@
       "file": "array-amplifier/array-amplifier.ecad",
       "picture": "array-amplifier/array-amplifier.svg",
       "version": 3,
-      "revision": 13
+      "revision": 16
     },
     {
       "id": "led-matrix-clock",
