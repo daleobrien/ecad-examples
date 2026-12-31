@@ -110,6 +110,28 @@
       "revision": 10
     },
     {
+      "id": "people-sensor",
+      "title": "Microwave People Sensor",
+      "summary": "Knows when someone is in the room, even sitting still, with a small radar and an ESP32-C6.",
+      "group": "Home and Wi-Fi",
+      "tags": [
+        "ESP32-C6",
+        "LD2410C",
+        "radar",
+        "presence",
+        "VEML7700",
+        "Thread",
+        "Zigbee",
+        "wireless",
+        "SMD"
+      ],
+      "built": false,
+      "file": "people-sensor/people-sensor.ecad",
+      "picture": "people-sensor/people-sensor.svg",
+      "version": 3,
+      "revision": 13
+    },
+    {
       "id": "esp32-cam-base",
       "title": "ESP32-CAM Base",
       "summary": "Gives an ESP32-CAM USB-C power, a way to load programs, a light and a motion sensor.",

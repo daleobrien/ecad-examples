@@ -4,6 +4,7 @@ battery-sensor
 plant-waterer
 air-quality-monitor
 garage-door-controller
+people-sensor
 esp32-cam-base
 xiao-weather
 macro-pad

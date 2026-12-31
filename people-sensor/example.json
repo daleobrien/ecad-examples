@@ -1,0 +1,17 @@
+{
+  "title": "Microwave People Sensor",
+  "summary": "Knows when someone is in the room, even sitting still, with a small radar and an ESP32-C6.",
+  "group": "Home and Wi-Fi",
+  "tags": [
+    "ESP32-C6",
+    "LD2410C",
+    "radar",
+    "presence",
+    "VEML7700",
+    "Thread",
+    "Zigbee",
+    "wireless",
+    "SMD"
+  ],
+  "built": false
+}

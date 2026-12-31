@@ -15,6 +15,7 @@ shows up without a new version of eCad.
 | [Plant Waterer](plant-waterer) | Reads the soil in two pots and runs a small pump for each, over Wi-Fi |
 | [Air Quality Monitor](air-quality-monitor) | Shows CO2 on a small screen, with lights and a beep when a room needs air |
 | [Garage Door Controller](garage-door-controller) | Presses a garage door opener's button over Wi-Fi, and says if the door is open |
+| [Microwave People Sensor](people-sensor) | Knows when someone is in the room, even sitting still, with a small radar and an ESP32-C6 |
 | [ESP32-CAM Base](esp32-cam-base) | Gives an ESP32-CAM USB-C power, a way to load programs, a light and a motion sensor |
 | [XIAO Weather](xiao-weather) | Temperature, humidity and pressure, with Wi-Fi |
 
