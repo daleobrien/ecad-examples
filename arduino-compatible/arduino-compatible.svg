@@ -45,6 +45,7 @@
 <path d="M58.47 18.51L59.62 18.51L66.32 25.21" fill="none" stroke="#195a3a" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M33.12 30.96L34.33 32.16L34.33 40.81L34.33 41.12L34.10 41.34L26.30 49.15L26.16 49.15" fill="none" stroke="#195a3a" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M35.02 30.25L32.36 30.25L26.16 36.45" fill="none" stroke="#195a3a" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58.95 44.26L59.92 44.26" fill="none" stroke="#3f9468" stroke-width="0.50" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M61.97 10.34L61.97 11.21L61.95 11.24L61.00 11.24L60.97 11.21L60.97 10.34" fill="none" stroke="#3f9468" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M60.95 58.01L62.30 58.01" fill="none" stroke="#3f9468" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M62.87 47.43L62.87 46.08" fill="none" stroke="#3f9468" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
@@ -132,8 +133,8 @@
 <circle cx="52.60" cy="30.40" r="0.15" fill="#195a3a"/>
 <circle cx="52.16" cy="32.32" r="0.30" fill="#3f9468"/>
 <circle cx="52.16" cy="32.32" r="0.15" fill="#195a3a"/>
-<circle cx="58.95" cy="43.76" r="0.30" fill="#3f9468"/>
-<circle cx="58.95" cy="43.76" r="0.15" fill="#195a3a"/>
+<circle cx="59.92" cy="44.26" r="0.30" fill="#3f9468"/>
+<circle cx="59.92" cy="44.26" r="0.15" fill="#195a3a"/>
 <circle cx="58.95" cy="42.26" r="0.30" fill="#3f9468"/>
 <circle cx="58.95" cy="42.26" r="0.15" fill="#195a3a"/>
 <circle cx="43.87" cy="46.18" r="0.30" fill="#3f9468"/>
