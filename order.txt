@@ -5,6 +5,8 @@ plant-waterer
 air-quality-monitor
 garage-door-controller
 people-sensor
+sensor-box
+matter-switch
 esp32-cam-base
 xiao-weather
 macro-pad
@@ -29,4 +31,5 @@ breadboard-supply
 guitar-overdrive
 headphone-amp
 wifi-speaker
+array-amplifier
 led-matrix-clock

@@ -132,6 +132,52 @@
       "revision": 13
     },
     {
+      "id": "sensor-box",
+      "title": "Sensor Box",
+      "summary": "Measures CO2, temperature, humidity, air pressure, light and noise, and keeps a record on a memory card.",
+      "group": "Home and Wi-Fi",
+      "tags": [
+        "ESP32-C6",
+        "SCD41",
+        "SHT45",
+        "BMP390",
+        "VEML7700",
+        "ICS-43434",
+        "microSD",
+        "CO2",
+        "Thread",
+        "Zigbee",
+        "wireless",
+        "SMD"
+      ],
+      "built": false,
+      "file": "sensor-box/sensor-box.ecad",
+      "picture": "sensor-box/sensor-box.svg",
+      "version": 3,
+      "revision": 13
+    },
+    {
+      "id": "matter-switch",
+      "title": "Matter Light Switch",
+      "summary": "Turns a 230 V light on and off over Matter, by its wall switch or by a button. Mains: read its warnings first.",
+      "group": "Home and Wi-Fi",
+      "tags": [
+        "ESP32-C6",
+        "Matter",
+        "Thread",
+        "relay",
+        "mains",
+        "230 V",
+        "wireless",
+        "SMD"
+      ],
+      "built": false,
+      "file": "matter-switch/matter-switch.ecad",
+      "picture": "matter-switch/matter-switch.svg",
+      "version": 3,
+      "revision": 13
+    },
+    {
       "id": "esp32-cam-base",
       "title": "ESP32-CAM Base",
       "summary": "Gives an ESP32-CAM USB-C power, a way to load programs, a light and a motion sensor.",
@@ -571,6 +617,26 @@
       "picture": "wifi-speaker/wifi-speaker.svg",
       "version": 3,
       "revision": 10
+    },
+    {
+      "id": "array-amplifier",
+      "title": "Array Amplifier",
+      "summary": "Eight channels of digital amplifier for a line of small speakers, fed by one network cable.",
+      "group": "Sound and displays",
+      "tags": [
+        "TAS5825M",
+        "TDM",
+        "I2S",
+        "class D",
+        "speaker array",
+        "RS-422",
+        "SMD"
+      ],
+      "built": false,
+      "file": "array-amplifier/array-amplifier.ecad",
+      "picture": "array-amplifier/array-amplifier.svg",
+      "version": 3,
+      "revision": 13
     },
     {
       "id": "led-matrix-clock",

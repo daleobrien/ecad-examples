@@ -1,0 +1,20 @@
+{
+  "title": "Sensor Box",
+  "summary": "Measures CO2, temperature, humidity, air pressure, light and noise, and keeps a record on a memory card.",
+  "group": "Home and Wi-Fi",
+  "tags": [
+    "ESP32-C6",
+    "SCD41",
+    "SHT45",
+    "BMP390",
+    "VEML7700",
+    "ICS-43434",
+    "microSD",
+    "CO2",
+    "Thread",
+    "Zigbee",
+    "wireless",
+    "SMD"
+  ],
+  "built": false
+}

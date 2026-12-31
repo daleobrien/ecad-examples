@@ -1,0 +1,16 @@
+{
+  "title": "Matter Light Switch",
+  "summary": "Turns a 230 V light on and off over Matter, by its wall switch or by a button. Mains: read its warnings first.",
+  "group": "Home and Wi-Fi",
+  "tags": [
+    "ESP32-C6",
+    "Matter",
+    "Thread",
+    "relay",
+    "mains",
+    "230 V",
+    "wireless",
+    "SMD"
+  ],
+  "built": false
+}

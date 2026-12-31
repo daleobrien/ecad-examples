@@ -16,6 +16,8 @@ shows up without a new version of eCad.
 | [Air Quality Monitor](air-quality-monitor) | Shows CO2 on a small screen, with lights and a beep when a room needs air |
 | [Garage Door Controller](garage-door-controller) | Presses a garage door opener's button over Wi-Fi, and says if the door is open |
 | [Microwave People Sensor](people-sensor) | Knows when someone is in the room, even sitting still, with a small radar and an ESP32-C6 |
+| [Sensor Box](sensor-box) | Measures CO2, temperature, humidity, air pressure, light and noise, and keeps a record on a memory card |
+| [Matter Light Switch](matter-switch) | Turns a 230 V light on and off over Matter, by its wall switch or by a button. Mains: read its warnings first |
 | [ESP32-CAM Base](esp32-cam-base) | Gives an ESP32-CAM USB-C power, a way to load programs, a light and a motion sensor |
 | [XIAO Weather](xiao-weather) | Temperature, humidity and pressure, with Wi-Fi |
 
@@ -65,6 +67,7 @@ shows up without a new version of eCad.
 | [Guitar Overdrive](guitar-overdrive) | A pedal that turns a clean guitar into a warm, crunchy one |
 | [Headphone Amplifier](headphone-amp) | A small stereo amplifier for headphones, on parts with legs |
 | [Wi-Fi Speaker](wifi-speaker) | Plays internet radio or announcements through a small speaker |
+| [Array Amplifier](array-amplifier) | Eight channels of digital amplifier for a line of small speakers, fed by one network cable |
 | [LED Matrix Clock](led-matrix-clock) | A clock for a row of LED matrix modules, set over Wi-Fi and kept by a coin cell |
 
 None has been made as a real board yet. If you make one, please say how it

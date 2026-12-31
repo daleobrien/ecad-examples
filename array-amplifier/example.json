@@ -1,0 +1,15 @@
+{
+  "title": "Array Amplifier",
+  "summary": "Eight channels of digital amplifier for a line of small speakers, fed by one network cable.",
+  "group": "Sound and displays",
+  "tags": [
+    "TAS5825M",
+    "TDM",
+    "I2S",
+    "class D",
+    "speaker array",
+    "RS-422",
+    "SMD"
+  ],
+  "built": false
+}
