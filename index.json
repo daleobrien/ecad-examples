@@ -655,6 +655,24 @@
       "picture": "led-matrix-clock/led-matrix-clock.svg",
       "version": 3,
       "revision": 10
+    },
+    {
+      "id": "strap-light",
+      "title": "Strap Light",
+      "summary": "Two red lights for a bag strap or an arm band, blinked by an ATtiny85 from a coin cell.",
+      "group": "Sound and displays",
+      "tags": [
+        "ATtiny85",
+        "CR2032",
+        "LED",
+        "battery",
+        "wearable"
+      ],
+      "built": false,
+      "file": "strap-light/strap-light.ecad",
+      "picture": "strap-light/strap-light.svg",
+      "version": 3,
+      "revision": 17
     }
   ]
 }

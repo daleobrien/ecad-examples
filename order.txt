@@ -33,3 +33,4 @@ headphone-amp
 wifi-speaker
 array-amplifier
 led-matrix-clock
+strap-light

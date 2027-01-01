@@ -69,6 +69,7 @@ shows up without a new version of eCad.
 | [Wi-Fi Speaker](wifi-speaker) | Plays internet radio or announcements through a small speaker |
 | [Array Amplifier](array-amplifier) | Eight channels of digital amplifier for a line of small speakers, fed by one network cable |
 | [LED Matrix Clock](led-matrix-clock) | A clock for a row of LED matrix modules, set over Wi-Fi and kept by a coin cell |
+| [Strap Light](strap-light) | Two red lights for a bag strap or an arm band, blinked by an ATtiny85 from a coin cell |
 
 None has been made as a real board yet. If you make one, please say how it
 went.
