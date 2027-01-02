@@ -154,7 +154,7 @@
       "file": "sensor-box/sensor-box.ecad",
       "picture": "sensor-box/sensor-box.svg",
       "version": 3,
-      "revision": 15
+      "revision": 17
     },
     {
       "id": "matter-switch",
@@ -175,7 +175,7 @@
       "file": "matter-switch/matter-switch.ecad",
       "picture": "matter-switch/matter-switch.svg",
       "version": 3,
-      "revision": 13
+      "revision": 17
     },
     {
       "id": "esp32-cam-base",
@@ -325,7 +325,7 @@
       "file": "esp32-s3-board/esp32-s3-board.ecad",
       "picture": "esp32-s3-board/esp32-s3-board.svg",
       "version": 3,
-      "revision": 10
+      "revision": 17
     },
     {
       "id": "arduino-compatible",
@@ -344,7 +344,7 @@
       "file": "arduino-compatible/arduino-compatible.ecad",
       "picture": "arduino-compatible/arduino-compatible.svg",
       "version": 3,
-      "revision": 15
+      "revision": 17
     },
     {
       "id": "attiny-programmer",
@@ -380,7 +380,7 @@
       "file": "usb-serial-adapter/usb-serial-adapter.ecad",
       "picture": "usb-serial-adapter/usb-serial-adapter.svg",
       "version": 3,
-      "revision": 10
+      "revision": 17
     },
     {
       "id": "level-shifter",
@@ -436,7 +436,7 @@
       "file": "two-wheel-robot/two-wheel-robot.ecad",
       "picture": "two-wheel-robot/two-wheel-robot.svg",
       "version": 3,
-      "revision": 15
+      "revision": 17
     },
     {
       "id": "stepper-board",
@@ -511,7 +511,7 @@
       "file": "lipo-power/lipo-power.ecad",
       "picture": "lipo-power/lipo-power.svg",
       "version": 3,
-      "revision": 10
+      "revision": 17
     },
     {
       "id": "usb-c-pd-trigger",
@@ -530,7 +530,7 @@
       "file": "usb-c-pd-trigger/usb-c-pd-trigger.ecad",
       "picture": "usb-c-pd-trigger/usb-c-pd-trigger.svg",
       "version": 3,
-      "revision": 15
+      "revision": 17
     },
     {
       "id": "buck-converter",
@@ -563,7 +563,7 @@
       "file": "breadboard-supply/breadboard-supply.ecad",
       "picture": "breadboard-supply/breadboard-supply.svg",
       "version": 3,
-      "revision": 9
+      "revision": 17
     },
     {
       "id": "guitar-overdrive",
